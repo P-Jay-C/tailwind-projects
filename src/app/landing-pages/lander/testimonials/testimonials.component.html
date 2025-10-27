@@ -1,0 +1,24 @@
+<section id="testimonials" class="py-20 lg:py-40">
+  <div class="container mx-auto">
+    <p class="uppercase tracking-wider mb-8 text-gray-600 text-center">
+      What are customes saying
+    </p>
+
+    <div class="flex flex-col md:flex-row md:-mx-3" >
+      <div *ngFor=" let testimonial of testimonials" class="flex-1 px-3 mb-8">
+        <div class="p-12 rounded-lg border border-solid border-gray-200" style="box-shadow:0 10px 28px rgba(0,0,0,.08)">
+          <p class="text-xl font-semibold"> {{ testimonial.title }}</p>
+          <p class="mt-6"> {{ testimonial.text}}</p>
+        </div>
+
+        <div class="flex items-center mt-8">
+          <img class="w-12 h-12 mr-4 rounded-full" [src]="testimonial.image" [alt]="testimonial.name" >
+          <div>
+            <p> {{ testimonial.name }}</p>
+            <p> {{ testimonial.role }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
